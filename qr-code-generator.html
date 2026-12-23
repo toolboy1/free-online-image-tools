@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR Code Generator | Free Online Image Tools</title>
+<meta name="description" content="Create a free QR code for any link or text and download it as a PNG. No sign-up required.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="QR Code Generator | Free Online Image Tools">
+<meta property="og:description" content="Create a free QR code for any link or text and download it as a PNG. No sign-up required.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "QR Code Generator", "description": "Create downloadable QR codes for links and text", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">IMG</span><span>Free Online <em>Image Tools</em></span></a>
+<nav class="nav-links" aria-label="Main">
+<a href="image-compressor.html">Compress</a><a href="image-converter.html">Convert</a><a href="image-resizer.html">Resize</a><a href="qr-code-generator.html">QR Code</a><a href="word-counter.html">Word Counter</a>
+</nav></div></header>
+<main class="wrap">
+<section class="tool-head"><span class="eyebrow">Free · No sign-up · Private</span><h1>QR Code Generator</h1><p class="lead">Turn a link or text into a QR code you can download and share.</p></section><section class="panel">
+ <div><label for="text">Link or text</label><input type="url" id="text" placeholder="https://example.com"></div>
+ <div class="controls">
+ <div><label for="size">Download size</label><select id="size"><option value="512">512 × 512</option><option value="1024">1024 × 1024</option><option value="256">256 × 256</option></select></div>
+ <div><label for="dark">QR colour</label><input type="color" id="dark" value="#17201e"></div>
+ <div><label for="light">Background colour</label><input type="color" id="light" value="#ffffff"></div>
+ </div>
+ <div class="preview" id="preview"><canvas id="qrCanvas" width="512" height="512" aria-label="Generated QR code"></canvas></div>
+ <p class="error" id="error" role="alert"></p>
+ <div class="actions"><button class="btn" id="generate">Generate QR Code</button>
+ <button class="btn orange" id="download" disabled>Download PNG</button></div>
+ <div class="notice"><strong>Tip:</strong> keep strong contrast between the QR colour and background so phones can scan it easily. Always test your QR code before printing.</div>
+ </section><section class="section faq"><h2>Frequently Asked Questions</h2><details><summary>Does this QR code expire?</summary><p>No. The link or text is stored inside the QR code itself.</p></details><details><summary>Can I use it for printing?</summary><p>Yes, download the 1024 × 1024 size for sharper print quality.</p></details><details><summary>What can I put in a QR code?</summary><p>Website links, plain text, email addresses and more.</p></details></section>
+<!-- ADSTERRA: paste ONE banner/native ad code inside the div below when approved. Do not add popunder code here. -->
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot"><div><strong>Free Online Image Tools</strong><p class="small">Free browser tools for creators and students.<br>Your files stay on your device.</p></div>
+<nav class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a></nav></div>
+<p class="small">© 2026 Free Online Image Tools. Made for creators and students.</p>
+</div></footer>
+<script src="assets/common.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="assets/qr.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap for Free Online Image Tools -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/image-compressor.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/image-converter.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/image-resizer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/qr-code-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/word-counter.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/about.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://toolboy1.github.io/free-online-image-tools/privacy.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+</urlset>

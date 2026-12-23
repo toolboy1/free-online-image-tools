@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNG to JPG and JPG to PNG Converter | Free Online Image Tools</title>
+<meta name="description" content="Convert PNG to JPG, JPG to PNG or images to WebP online for free, privately in your browser.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="PNG to JPG and JPG to PNG Converter | Free Online Image Tools">
+<meta property="og:description" content="Convert PNG to JPG, JPG to PNG or images to WebP online for free, privately in your browser.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PNG / JPG Converter", "description": "Convert PNG, JPG and WebP images in your browser", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">IMG</span><span>Free Online <em>Image Tools</em></span></a>
+<nav class="nav-links" aria-label="Main">
+<a href="image-compressor.html">Compress</a><a href="image-converter.html">Convert</a><a href="image-resizer.html">Resize</a><a href="qr-code-generator.html">QR Code</a><a href="word-counter.html">Word Counter</a>
+</nav></div></header>
+<main class="wrap">
+<section class="tool-head"><span class="eyebrow">Free · No sign-up · Private</span><h1>PNG / JPG Converter</h1><p class="lead">Convert your image to PNG, JPG or WebP in one click.</p></section><section class="panel">
+<div class="drop" id="drop" role="button" tabindex="0"><strong>Drop your image here</strong><span>or click to choose a JPG, PNG or WebP file</span></div>
+<input type="file" id="file" accept="image/*" hidden>
+<p class="small" id="fileName"></p>
+<div class="preview" id="preview"><img id="previewImg" alt="Selected image preview"></div>
+<div class="controls"><div><label for="format">Convert to</label><select id="format"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
+      <div><label for="quality">Quality for JPG/WebP: <span id="qualityValue">90</span>%</label><input type="range" id="quality" min="10" max="100" value="90"></div></div>
+
+<div class="stats"><div class="stat"><b id="originalSize">—</b><span>Original size</span></div><div class="stat"><b id="newSize">—</b><span>New size</span></div><div class="stat"><b id="dimensions">—</b><span>Dimensions</span></div><div class="stat"><b id="outputFormat">—</b><span>Output</span></div></div>
+<p class="error" id="error" role="alert"></p>
+<div class="actions"><button class="btn orange" id="download" disabled>Download Result</button></div>
+<div class="notice success"><strong>Private by design:</strong> your image is processed in your browser. It is not uploaded to our server.</div>
+</section><section class="section faq"><h2>Frequently Asked Questions</h2><details><summary>What happens to transparency in JPG?</summary><p>JPG cannot store transparency, so transparent areas become white.</p></details><details><summary>When should I use PNG?</summary><p>Use PNG for logos, screenshots and images that need transparency.</p></details><details><summary>Is my image uploaded?</summary><p>No, conversion happens in your browser.</p></details></section>
+<!-- ADSTERRA: paste ONE banner/native ad code inside the div below when approved. Do not add popunder code here. -->
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot"><div><strong>Free Online Image Tools</strong><p class="small">Free browser tools for creators and students.<br>Your files stay on your device.</p></div>
+<nav class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a></nav></div>
+<p class="small">© 2026 Free Online Image Tools. Made for creators and students.</p>
+</div></footer>
+<script src="assets/common.js"></script>
+<script src="assets/converter.js"></script>
+</body></html>

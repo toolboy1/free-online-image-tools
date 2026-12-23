@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Resizer Online | Free Online Image Tools</title>
+<meta name="description" content="Resize images online for YouTube thumbnails, Instagram and websites. Free, private and no sign-up.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Image Resizer Online | Free Online Image Tools">
+<meta property="og:description" content="Resize images online for YouTube thumbnails, Instagram and websites. Free, private and no sign-up.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Image Resizer", "description": "Resize images to exact pixel sizes in your browser", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">IMG</span><span>Free Online <em>Image Tools</em></span></a>
+<nav class="nav-links" aria-label="Main">
+<a href="image-compressor.html">Compress</a><a href="image-converter.html">Convert</a><a href="image-resizer.html">Resize</a><a href="qr-code-generator.html">QR Code</a><a href="word-counter.html">Word Counter</a>
+</nav></div></header>
+<main class="wrap">
+<section class="tool-head"><span class="eyebrow">Free · No sign-up · Private</span><h1>Image Resizer</h1><p class="lead">Resize any image to the exact size you need, including 1280 × 720 YouTube thumbnails.</p></section><section class="panel">
+<div class="drop" id="drop" role="button" tabindex="0"><strong>Drop your image here</strong><span>or click to choose a JPG, PNG or WebP file</span></div>
+<input type="file" id="file" accept="image/*" hidden>
+<p class="small" id="fileName"></p>
+<div class="preview" id="preview"><img id="previewImg" alt="Selected image preview"></div>
+<div class="controls"><div><label for="width">Width (px)</label><input type="number" id="width" min="1" value="1280"></div>
+      <div><label for="height">Height (px)</label><input type="number" id="height" min="1" value="720"></div>
+      <div><label for="mode">Resize mode</label><select id="mode"><option value="crop">Crop center (exact size)</option><option value="fit">Fit inside (no distortion)</option><option value="stretch">Stretch (exact size)</option></select></div>
+      <div><label for="format">Output format</label><select id="format"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select></div></div>
+<div><label>Quick sizes</label><div class="preset-row">
+   <button class="preset" data-preset="1280x720">YouTube Thumbnail 1280×720</button>
+   <button class="preset" data-preset="1920x1080">Full HD 1920×1080</button>
+   <button class="preset" data-preset="1080x1080">Instagram Post 1080×1080</button>
+   <button class="preset" data-preset="1080x1920">Story / Reel 1080×1920</button></div>
+   <label class="check" style="margin-top:14px"><input type="checkbox" id="lock"> Lock aspect ratio</label></div>
+<div class="stats"><div class="stat"><b id="originalSize">—</b><span>Original size</span></div><div class="stat"><b id="newSize">—</b><span>New size</span></div><div class="stat"><b id="dimensions">—</b><span>Output size</span></div></div>
+<p class="error" id="error" role="alert"></p>
+<div class="actions"><button class="btn orange" id="download" disabled>Download Result</button></div>
+<div class="notice success"><strong>Private by design:</strong> your image is processed in your browser. It is not uploaded to our server.</div>
+</section><section class="section faq"><h2>Frequently Asked Questions</h2><details><summary>What size is a YouTube thumbnail?</summary><p>1280 × 720 pixels is the recommended size.</p></details><details><summary>Crop or fit?</summary><p>Crop fills the exact size and trims the edges. Fit keeps the whole image without distortion.</p></details><details><summary>Is my image uploaded?</summary><p>No, resizing happens in your browser.</p></details></section>
+<!-- ADSTERRA: paste ONE banner/native ad code inside the div below when approved. Do not add popunder code here. -->
+<div class="ad-slot" aria-label="Advertisement"></div>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot"><div><strong>Free Online Image Tools</strong><p class="small">Free browser tools for creators and students.<br>Your files stay on your device.</p></div>
+<nav class="foot-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a></nav></div>
+<p class="small">© 2026 Free Online Image Tools. Made for creators and students.</p>
+</div></footer>
+<script src="assets/common.js"></script>
+<script src="assets/resizer.js"></script>
+</body></html>
