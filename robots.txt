@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toolboy1.github.io/free-online-image-tools/sitemap.xml
